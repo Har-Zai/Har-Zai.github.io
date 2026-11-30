@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zairah Hino | Portfolio</title>
+  <meta name="description" content="Portfolio of Zairah Hino, Computer & Information Technology student and open source enthusiast.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="logo" href="#about">Zairah Hino</a>
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme">☀</button>
+        <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- About / Hero -->
+    <section id="about" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">CIT 240: Open Source Programming</p>
+          <h1>Hi, I’m <span class="accent">Zairah Hino</span></h1>
+          <p class="subtitle">Aspiring Web Developer &amp; Open Source Enthusiast</p>
+          <p class="lead">I am a Computer &amp; Information Technology student passionate about building accessible, performant web applications and contributing to open-source software. My goal is to grow into a full-stack developer who builds useful tools and works with open source communities.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="https://github.com/Har-Zai" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+            <a class="btn btn-secondary" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="btn btn-link" href="#projects">Explore Projects ↓</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="assets/profile.png" alt="Portrait of Zairah Hino">
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <p class="eyebrow">Capabilities</p>
+        <h2>Technical Skills Matrix</h2>
+        <div class="skills-grid">
+          <article class="card">
+            <h3>Languages</h3>
+            <div class="badges">
+              <span class="badge">HTML5</span><span class="badge">CSS3</span><span class="badge">JavaScript</span><span class="badge">Python</span><span class="badge">PHP</span>
+            </div>
+          </article>
+          <article class="card">
+            <h3>Tools &amp; Infrastructure</h3>
+            <div class="badges">
+              <span class="badge">Git</span><span class="badge">GitHub</span><span class="badge">Docker</span><span class="badge">Linux</span><span class="badge">MySQL</span><span class="badge">VS Code</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2>Featured Projects</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all" type="button">All</button>
+            <button class="filter-btn" data-filter="web" type="button">Web</button>
+            <button class="filter-btn" data-filter="backend" type="button">Backend</button>
+            <button class="filter-btn" data-filter="open-source" type="button">Open Source</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card" data-category="web backend">
+  <img src="assets/project1.png" alt="MENRO dashboard showing active barangays, requests, routes and waste segregation overview">
+  <div class="card-body">
+    <h3>MENRO Waste Management Dashboard</h3>
+    <p>An admin dashboard for the Municipality of Lambunao's environmental office (MENRO). It tracks barangay requests, collection routes, and waste segregation counts by category.</p>
+    <div class="badges small"><span class="badge">PHP</span><span class="badge">MySQL</span><span class="badge">JavaScript</span><span class="badge">CSS3</span></div>
+  </div>
+  <div class="card-actions">
+    <a class="btn btn-secondary" href="https://github.com/Har-Zai/ecosort" target="_blank" rel="noopener noreferrer">GitHub Source</a>
+    <a class="btn btn-primary" href="https://github.com/Har-Zai/menro#readme" target="_blank" rel="noopener noreferrer">Live Demo</a>
+  </div>
+</article>
+
+          <article class="card project-card" data-category="web">
+  <img src="assets/project2.png" alt="Zairah's first portfolio website with a pink theme, typing animation, and profile photo">
+  <div class="card-body">
+    <h3>My First Portfolio Website</h3>
+    <p>A personal portfolio I built in my second year of college using only HTML, CSS, and JavaScript. It has a neumorphic pink design, a typing-text animation, a dark mode toggle, a scroll progress bar, and sections for About, Gallery, Portfolio, and Contact.</p>
+    <div class="badges small"><span class="badge">HTML5</span><span class="badge">CSS3</span><span class="badge">JavaScript</span></div>
+  </div>
+  <div class="card-actions">
+    <a class="btn btn-secondary" href="https://github.com/Har-Zai/Zairah-new-portfolio" target="_blank" rel="noopener noreferrer">GitHub Source</a>
+    <a class="btn btn-primary" href="https://YOUR-USERNAME.github.io/Zairah-new-portfolio/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+  </div>
+</article>
+
+          <article class="card project-card" data-category="backend open-source">
+  <img src="assets/project3.png" alt="IoT waste sorting device with three bins, ultrasonic fill sensors, a rotating platform and an ESP32 controller">
+  <div class="card-body">
+    <h3>IoT Smart Waste Sorting Device</h3>
+    <p>An automatic sorter that separates waste into plastic, metal and others. Capacitive, inductive and IR sensors identify each item, and an ESP32 turns a NEMA 17 stepper to bring the right bin under the chute, then a servo releases the item. Ultrasonic sensors on each bin measure how full it is, and a buck converter steps the supply down to power the electronics.</p>
+    <div class="badges small"><span class="badge">ESP32</span><span class="badge">C++ / Arduino</span><span class="badge">NEMA 17</span><span class="badge">IoT Sensors</span></div>
+  </div>
+  <div class="card-actions">
+   <a class="btn btn-secondary" href="https://github.com/Har-Zai/Waste_iot" target="_blank" rel="noopener noreferrer">GitHub Source</a>
+    <a class="btn btn-primary" href="https://www.youtube.com/YOUR-DEMO-VIDEO" target="_blank" rel="noopener noreferrer">Live Demo</a>
+  </div>
+</article>
+        </div>
+      </div>
+    </section>
+
+    
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="card pad contact-box">
+          <div>
+            <p class="eyebrow">Get In Touch</p>
+            <h2>Let’s Build Something Together</h2>
+            <p class="lead">I’m looking for internships, open-source collaborations, and junior web development opportunities. Reach out by email or connect on GitHub and LinkedIn.</p>
+            <div class="btn-row">
+              <a class="btn btn-primary" href="mailto:zairah.hino@wvsu.edu.ph">zairah.hino@wvsu.edu.ph</a>
+              <a class="btn btn-secondary" href="https://github.com/Har-Zai" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a class="btn btn-secondary" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+          </div>
+          <ul class="info-list">
+            <li><span>Program</span>Computer &amp; Information Technology</li>
+            <li><span>Coursework</span>CIT 240: Open Source Programming</li>
+            <li><span>Availability</span>Open to Remote &amp; Hybrid Roles</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>© 2026 Zairah Hino. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com/Har-Zai" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
